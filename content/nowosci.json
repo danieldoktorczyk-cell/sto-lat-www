@@ -2,8 +2,8 @@
   "wydania": [
     {
       "wersja": "1.0",
-      "status": "w przygotowaniu",
-      "data": "",
+      "status": "wydana",
+      "data": "2026-11-10",
       "tytul": "Pierwsze wydanie",
       "wyrozniki": [
         {"tytul": "Widżet na ekran główny", "opis": "Najbliższe wydarzenie zawsze na wierzchu, z przezroczystym tłem. Na Androidzie."},
@@ -27,6 +27,7 @@
     }
   ],
   "aktualnosci": [
+    {"data": "2026-11-10", "tag": "Aplikacja", "tytul": "Sto lat! jest już w Google Play", "tekst": "Wersja 1.0 jest dostępna w Google Play na telefony z Androidem. Za darmo, bez konta i bez reklam."},
     {"data": "2026-10-12", "tag": "Aplikacja", "tytul": "Przygotowujemy publikację w Google Play", "tekst": "Wersja 1.0 jest gotowa do wysłania do sklepu. Gdy tylko zostanie zatwierdzona, w tym miejscu pojawi się przycisk pobierania."},
     {"data": "2026-10-12", "tag": "Strona", "tytul": "Ruszyła strona „Sto lat!”", "tekst": "Znajdziesz tu opis funkcji, odpowiedzi na najczęstsze pytania i politykę prywatności. Wiadomości o aplikacji będziemy zbierać w tej sekcji."}
   ]
