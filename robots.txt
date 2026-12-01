@@ -1,4 +1,5 @@
 User-Agent: *
 Allow: /
+Disallow: /social/
 
 Sitemap: https://stolat.app/sitemap.xml
